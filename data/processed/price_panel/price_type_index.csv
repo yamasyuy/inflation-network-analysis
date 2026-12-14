@@ -1,0 +1,5 @@
+price_type_idx,price_type
+0,producer_domestic
+1,producer_export
+2,producer_import
+3,consumer

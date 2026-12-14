@@ -1,0 +1,6 @@
+relation_idx,relation_code,relation_name,direction,source_price_channel,source_price_basis
+0,FD,Forward Domestic,forward,producer_domestic,domestic
+1,FM,Forward Import,forward,producer_import,yen
+2,RD,Reverse Domestic,reverse,producer_domestic,domestic
+3,RE,Reverse Export,reverse,producer_export,contract_currency
+4,RC,Reverse Consumer,reverse,consumer,cpi

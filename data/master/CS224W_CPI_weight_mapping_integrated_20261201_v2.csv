@@ -1,0 +1,169 @@
+﻿weight_mapping_id,node_code,variant,weight_sheet,mapping_decision,parent_series_code,parent_series_name,component_name,component_code,weight,verified_first_month,verified_last_month,source_group_verified
+CPI_WM0013,552101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0046,家賃,民営家賃,0047,225,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0013,552101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,住宅賃貸料,公営・都市再生機構・公社家賃,0048,28,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0008,211101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0214,石油製品,ガソリン,7301,182,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0008,211101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0214,石油製品,灯油,3701,38,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0008,211101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0214,石油製品,プロパンガス,3612,57,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,総合かぜ薬,6001,11,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,解熱鎮痛剤,6002,5,197201,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,胃腸薬,6012,9,197201,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,ビタミン剤Ａ,6021,4,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,ビタミン剤Ｂ,6022,4,197504,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,ドリンク剤,6031,19,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,皮膚病薬,6051,7,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,はり薬,6061,6,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,目薬,6062,8,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,漢方薬,6091,8,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0007,207101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0108,医薬品・健康保持用摂取品,鼻炎薬,6003,8,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0018,631102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0119,授業料等,中学校授業料（私立）,8010,11,197001,202609,2020 CPI national weight/code verified in official weight table; monthly series and date range NOT_VERIFIED
+CPI_WM0018,631102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0119,授業料等,高等学校授業料（私立）,8030,37,197001,202609,2020 CPI national weight/code verified in official weight table; monthly series and date range NOT_VERIFIED
+CPI_WM0018,631102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0119,授業料等,大学授業料（私立）,8060,91,197001,202609,2020 CPI national weight/code verified in official weight table; monthly series and date range NOT_VERIFIED
+CPI_WM0018,631102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0119,授業料等,短期大学授業料（私立）,8070,5,199501,202609,2020 CPI national weight/code verified in official weight table; monthly series and date range NOT_VERIFIED
+CPI_WM0018,631102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0119,授業料等,専修学校授業料（私立）,8077,13,200501,202609,2020 CPI national weight/code verified in official weight table; monthly series and date range NOT_VERIFIED
+CPI_WM0019,661101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,物品賃貸業（貸自動車を除く。）,被服賃借料,5731,3,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0019,661101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,物品賃貸業（貸自動車を除く。）,ビデオソフトレンタル料,9391,3,199001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0020,663110,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0116,自動車等維持,自動車整備費（定期点検）,7331,37,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0020,663110,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0116,自動車等維持,自動車整備費（パンク修理）,7335,29,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0020,663110,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0116,自動車等維持,自動車オイル交換料,7341,13,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0012,531202,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,損害保険,火災・地震保険料,3180,67,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0012,531202,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,損害保険,自動車保険料（自賠責）,7370,44,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0012,531202,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,損害保険,自動車保険料（任意）,7390,198,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0012,531202,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,損害保険,傷害保険料,9928,119,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0014,571101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0112,交通,鉄道運賃（ＪＲ）,0179,57,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0014,571101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,鉄道旅客輸送,鉄道運賃（ＪＲ以外）,0180,40,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0015,578901,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0182,有料道路料ユウリョウドウロリョウ,高速自動車国道料金,7363,20,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0015,578901,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0182,有料道路料ユウリョウドウロリョウ,都市高速道路料金,7364,7,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0015,578901,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0182,有料道路料ユウリョウドウロリョウ,駐車料金,7343,8,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0009,289909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の金属製品,はさみ,9129,5,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0009,289909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の金属製品,鍋,4331,6,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0009,289909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の金属製品,フライパン,4334,9,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0009,289909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の金属製品,水筒,4326,4,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,豆腐,1471,15,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,油揚げ,1472,8,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,納豆,1473,13,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,こんにゃく,1481,5,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,もち,1081,7,197501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,健康保持用摂取品Ａ,6090,19,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0005,111909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の食料品,健康保持用摂取品Ｂ,6094,19,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,すし（弁当）Ａ,1795,29,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,すし（弁当）Ｂ,1798,15,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,弁当Ａ,1791,25,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,弁当Ｂ,1797,25,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,おにぎり,1793,15,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,調理パスタ,1796,5,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,調理ピザ,1799,5,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,サラダ,1811,19,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,コロッケ,1821,12,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,豚カツ,1831,13,197501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,からあげ,1842,30,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,やきとり,1843,9,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,ハンバーグ,1844,5,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,ぎょうざ,1881,11,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,きんぴら,1813,2,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,うなぎかば焼き,1801,9,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,焼き魚,1802,10,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,煮豆,1812,7,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,焼豚,1814,10,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,サラダチキン,1892,10,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0004,111903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0034,調理食品,おでん,1893,5,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,牛乳,1303,41,197501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,粉ミルク,1311,2,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,ヨーグルト,1333,37,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,バター,1321,3,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,チーズ（国産品）,1331,10,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,チーズ（輸入品）,1332,7,199501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,牛乳・乳製品,アイスクリーム,1782,35,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0001,111102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0017,他の飲料,乳酸菌飲料,1972,15,197504,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0016,592102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0142,放送受信料,放送受信料（ケーブル）,9368,33,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0016,592102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0142,放送受信料,放送受信料（ＮＨＫ・ケーブル以外）,9367,6,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（英会話）,9328,11,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（書道）,9329,9,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（音楽）,9326,16,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（ダンス）,9319,9,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（水泳）,9313,28,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,講習料（体育）,9343,7,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,補習教育（小学校）,8203,24,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,補習教育（中学校）,8201,36,197601,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0023,679903,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0140,月謝類,補習教育（高校・予備校）,8204,23,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,茶飲料,1914,22,199501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,コーヒー飲料Ａ,1923,13,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,コーヒー飲料Ｂ,1924,3,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,果実ジュース,1930,7,199501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,果汁入り飲料,1931,7,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,野菜ジュース,1941,14,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,炭酸飲料,1951,20,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,ノンアルコールビール,1952,3,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,ミネラルウォーター,1982,10,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,宅配水,1984,3,202001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,スポーツドリンク,1981,5,199501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0006,112902,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0037,飲料,豆乳,1983,6,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0017,595103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0134,書籍・他の印刷物,月刊誌,9226,7,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0017,595103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0134,書籍・他の印刷物,週刊誌,9230,2,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0017,595103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0134,書籍・他の印刷物,単行本Ａ,9261,11,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0017,595103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0134,書籍・他の印刷物,単行本Ｂ,9263,14,197601,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0002,111402,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0005,パン,食パン,1021,32,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0002,111402,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0005,パン,あんパン,1022,35,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0002,111402,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0005,パン,カレーパン,1023,18,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0002,111402,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0005,パン,調理パン,1792,18,199001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,ゴルフ練習料金,9353,6,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,ゴルフプレー料金,9357,26,199501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,ボウリングゲーム代,9361,3,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,プール使用料,9359,3,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,フィットネスクラブ使用料,9362,17,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0022,674104,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0143,入場・観覧・ゲーム代,テーマパーク入場料,9372,13,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0011,391909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の製造工業製品,歯ブラシ,9611,6,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0011,391909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の製造工業製品,傘,9701,5,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0011,391909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の製造工業製品,水筒,4326,4,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0011,391909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の製造工業製品,眼鏡,6121,18,197501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0011,391909,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,,その他の製造工業製品,コンタクトレンズ,6161,12,199001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,しょう油,1621,6,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,みそ,1631,8,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,酢,1633,3,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,ソース,1641,3,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,ケチャップ,1642,2,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,マヨネーズ,1643,5,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,ドレッシング,1645,8,201001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,カレールウ,1652,5,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,乾燥スープ,1653,13,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,風味調味料,1654,9,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,ふりかけ,1656,6,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,たれ,1655,6,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,つゆ,1659,12,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0003,111605,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0032,調味料,合わせ調味料,1657,9,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0021,673103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0146,理美容サービス,パーマネント代,9521,17,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0021,673103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0146,理美容サービス,カット代,9531,34,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0021,673103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0146,理美容サービス,ヘアカラーリング代,9532,15,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,温水洗浄便座,3103,8,200001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,温風ヒーター,4072,5,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,空気清浄機,4075,3,201501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気かみそり,9602,6,198501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気炊飯器,4002,12,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気洗濯機（全自動洗濯機）,4042,10,197504,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気洗濯機（洗濯乾燥機）,4043,10,200801,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気掃除機,4032,9,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電気冷蔵庫,4021,21,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0010,332102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0062,家事用耐久財,電子レンジ,4003,4,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0024,112109,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0041,酒類,焼酎,2011,18,197001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0024,112109,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0041,酒類,ワイン（国産品）,2041,3,198001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0024,112109,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0041,酒類,ワイン（輸入品）,2042,7,199001,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0024,112109,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),weighted_composite,0041,酒類,チューハイ,2012,12,200501,202609,2020 CPI national weight/code verified in official weight table
+CPI_WM0025,011301,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,生鮮野菜,生鮮野菜,0022,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0026,111101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,生鮮肉,生鮮肉,0014,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0027,111301,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,米類,米類,0004,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0028,111403,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,菓子類,菓子類,0033,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0029,114101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,たばこ,たばこ,0155,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0030,351101+351102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,自動車,自動車,0114,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0031,461100,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,電気代,電気代,3500,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0032,462101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,都市ガス代,都市ガス代,3600,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0033,471101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,水道料,水道料,3810,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0034,471103,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,下水道料,下水道料,4610,1,198501,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0035,572201,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,運送料,運送料,7433,1,198501,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0036,575101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,航空運賃,航空運賃,7070,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0037,591101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,インターネット接続料,インターネット接続料,9397,1,200301,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0038,591102,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,通信料（携帯電話）,通信料（携帯電話）,7430,1,200001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0039,593101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,ゲームソフト,ゲームソフト,9156,1,201001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0040,594101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,ウェブコンテンツ利用料,ウェブコンテンツ利用料,9403,1,201001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0041,661201,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,レンタカー料金,レンタカー料金,7344,1,200001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0042,669905,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,警備料,警備料,9931,1,201501,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0043,671101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,宿泊料,宿泊料,9300,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
+CPI_WM0044,672101,tax_included,2020年基準CPI品目情報一覧・全国ウェイト(1万分比),direct,,一般外食,一般外食,0043,1,197001,202609,総務省統計局 消費者物価指数 2020年基準 zmi2020a.xlsx（品目コード・名称・月次実測照合済）
